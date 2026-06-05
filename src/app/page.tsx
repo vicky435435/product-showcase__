@@ -36,7 +36,7 @@ export default function HomePage() {
         <div className="max-w-7xl mx-auto relative z-10">
           <div className="text-center max-w-3xl mx-auto">
             <span className="inline-block bg-indigo-600/20 border border-indigo-500/30 text-indigo-400 text-sm font-medium px-4 py-1.5 rounded-full mb-6">
-              🚀 New Arrivals Just Dropped
+               New Arrivals Just Dropped
             </span>
             <h1 className="text-5xl md:text-7xl font-bold text-white mb-6 leading-tight">
               Next-Gen Tech

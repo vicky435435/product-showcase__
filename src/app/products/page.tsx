@@ -53,7 +53,7 @@ export default function ProductsPage() {
   const resetFilters = () => setFilters(defaultFilters);
 
   return (
-    <div className="min-h-screen bg-gray-950 py-10 px-4">
+    <div className="min-h-screen bg-gray-950 py-10 px-4 overflow-x-hidden">
       <div className="max-w-7xl mx-auto">
 
         {/* Header */}
